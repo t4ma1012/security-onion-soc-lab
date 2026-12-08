@@ -1,0 +1,8 @@
+*.mp4
+*.pcap
+*.pcapng
+*.vmx*
+.env
+pass.txt
+users.txt
+__pycache__/
